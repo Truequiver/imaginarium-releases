@@ -1,10 +1,10 @@
 {
- "version": "2.13.0",
+ "version": "2.13.1",
  "minShell": 1,
- "notes": "Districts grow as a learner masters them: foundations become towers with roofs, lit windows and spires, saplings become full trees with flowers; they fade grey when memory fades. Worlds with a subject arrive with a matching atmosphere (forest, tech city, outer space, ocean, mountains, lab, ancient ruins, geometry); your own blank worlds stay a blank stage. Ctrl+C / Ctrl+V copy and paste things, even into another world.",
+ "notes": "Fix: typing in a note is saved as you type, and clicking back into a note no longer wipes what you wrote. Each note edit can be undone with Undo / Ctrl+Z.",
  "app": {
-  "url": "https://raw.githubusercontent.com/Truequiver/imaginarium-releases/main/updates/app-2.13.0.zip",
-  "sha256": "7fb9b5179c4fa941f5b20104161574b86b12753fdaed876c9ac59f67cdcd1796",
-  "size": 949890
+  "url": "https://raw.githubusercontent.com/Truequiver/imaginarium-releases/main/updates/app-2.13.1.zip",
+  "sha256": "7794f097dbac21664701b8c202a9bbcba6d7a70dcb9b6539dddda6d34f17cef0",
+  "size": 950060
  }
 }
