@@ -1,10 +1,10 @@
 {
- "version": "2.12.1",
+ "version": "2.13.0",
  "minShell": 1,
- "notes": "Saved packs now remember their map layout (Trail or By interest) and open the same way.",
+ "notes": "Districts grow as a learner masters them: foundations become towers with roofs, lit windows and spires, saplings become full trees with flowers; they fade grey when memory fades. Worlds with a subject arrive with a matching atmosphere (forest, tech city, outer space, ocean, mountains, lab, ancient ruins, geometry); your own blank worlds stay a blank stage. Ctrl+C / Ctrl+V copy and paste things, even into another world.",
  "app": {
-  "url": "https://raw.githubusercontent.com/Truequiver/imaginarium-releases/main/updates/app-2.12.1.zip",
-  "sha256": "d1b938bb1dfa40aa0e3740a3ea00f99318cdaba7480777a4237e921b65d5c2b5",
-  "size": 945194
+  "url": "https://raw.githubusercontent.com/Truequiver/imaginarium-releases/main/updates/app-2.13.0.zip",
+  "sha256": "7fb9b5179c4fa941f5b20104161574b86b12753fdaed876c9ac59f67cdcd1796",
+  "size": 949890
  }
 }
