@@ -1,10 +1,10 @@
 {
- "version": "2.13.1",
+ "version": "2.14.0",
  "minShell": 1,
- "notes": "Fix: typing in a note is saved as you type, and clicking back into a note no longer wipes what you wrote. Each note edit can be undone with Undo / Ctrl+Z.",
+ "notes": "Tab / Shift+Tab steps through everything in a world (or the worlds on the city map) and frames each one in a good camera view. New 'Same idea elsewhere' in each thing's panel: give things in different subjects the same Concepts word to link them as examples of one idea; press J to jump between them and Shift+J to come back.",
  "app": {
-  "url": "https://raw.githubusercontent.com/Truequiver/imaginarium-releases/main/updates/app-2.13.1.zip",
-  "sha256": "7794f097dbac21664701b8c202a9bbcba6d7a70dcb9b6539dddda6d34f17cef0",
-  "size": 950060
+  "url": "https://raw.githubusercontent.com/Truequiver/imaginarium-releases/main/updates/app-2.14.0.zip",
+  "sha256": "df67dc6dda5849c1690fd959511a1bfe866a9c4e0b46a90761675a1a22a63971",
+  "size": 952284
  }
 }
