@@ -1,10 +1,10 @@
 {
- "version": "2.14.0",
+ "version": "2.15.0",
  "minShell": 1,
- "notes": "Tab / Shift+Tab steps through everything in a world (or the worlds on the city map) and frames each one in a good camera view. New 'Same idea elsewhere' in each thing's panel: give things in different subjects the same Concepts word to link them as examples of one idea; press J to jump between them and Shift+J to come back.",
+ "notes": "New: your own Memory Palace (View \u2192 My Memory Palace). Walk up the driveway past the forest, beach and dock, and garden into a manor with a real floor plan: 19 rooms joined by doors, each with numbered spots to place things you want to remember. The Library holds your archive and the Trophy Room shows what you've achieved. Packs can include a gateway that leads to it.",
  "app": {
-  "url": "https://raw.githubusercontent.com/Truequiver/imaginarium-releases/main/updates/app-2.14.0.zip",
-  "sha256": "df67dc6dda5849c1690fd959511a1bfe866a9c4e0b46a90761675a1a22a63971",
-  "size": 952284
+  "url": "https://raw.githubusercontent.com/Truequiver/imaginarium-releases/main/updates/app-2.15.0.zip",
+  "sha256": "5effdcef538e6474f5f0d61946a570d2bf9c8adb6970d46343c5d8888d71dc1d",
+  "size": 961024
  }
 }
