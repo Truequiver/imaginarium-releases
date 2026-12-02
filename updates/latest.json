@@ -1,10 +1,10 @@
 {
- "version": "2.16.0",
+ "version": "2.17.0",
  "minShell": 1,
- "notes": "New: smarter bookshelves. PDFs you add to a world with a bookshelf are sorted by topic automatically: sections are named for you (Ecology & Nature, Business & Money, ...) and a second shelf appears when one fills up. \"Return all books\" puts every book back where it belongs. In the PDF reader you can now select text and save excerpts (and pin them into the world), bookmark pages, add labelled notes you can jump to across all your books, and every book reopens at the page where you stopped.",
+ "notes": "New: bookshelves tidy themselves. Add a bookshelf to a world with PDFs lying around and it gathers them, sorts them by topic and names each shelf by its subjects (for example \"Ecology \u00b7 Business \u00b7 Health\"), with bigger section labels you can read from across the room. Library \u25b8 Sort books gathers any scattered books too. The Windows window also opens 20% larger (download the new Imaginarium-Windows.zip once to get that part).",
  "app": {
-  "url": "https://raw.githubusercontent.com/Truequiver/imaginarium-releases/main/updates/app-2.16.0.zip",
-  "sha256": "c04dd2d595183b206760a37b0be95dfc3beb944151168e49007253f825f13228",
-  "size": 969512
+  "url": "https://raw.githubusercontent.com/Truequiver/imaginarium-releases/main/updates/app-2.17.0.zip",
+  "sha256": "3eb73621bc6970e9498e8e7b3bfa3e1832c65040cc6a52dd5d0a093d8d93e30b",
+  "size": 970050
  }
 }
