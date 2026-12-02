@@ -1,10 +1,10 @@
 {
- "version": "2.15.0",
+ "version": "2.16.0",
  "minShell": 1,
- "notes": "New: your own Memory Palace (View \u2192 My Memory Palace). Walk up the driveway past the forest, beach and dock, and garden into a manor with a real floor plan: 19 rooms joined by doors, each with numbered spots to place things you want to remember. The Library holds your archive and the Trophy Room shows what you've achieved. Packs can include a gateway that leads to it.",
+ "notes": "New: smarter bookshelves. PDFs you add to a world with a bookshelf are sorted by topic automatically: sections are named for you (Ecology & Nature, Business & Money, ...) and a second shelf appears when one fills up. \"Return all books\" puts every book back where it belongs. In the PDF reader you can now select text and save excerpts (and pin them into the world), bookmark pages, add labelled notes you can jump to across all your books, and every book reopens at the page where you stopped.",
  "app": {
-  "url": "https://raw.githubusercontent.com/Truequiver/imaginarium-releases/main/updates/app-2.15.0.zip",
-  "sha256": "5effdcef538e6474f5f0d61946a570d2bf9c8adb6970d46343c5d8888d71dc1d",
-  "size": 961024
+  "url": "https://raw.githubusercontent.com/Truequiver/imaginarium-releases/main/updates/app-2.16.0.zip",
+  "sha256": "c04dd2d595183b206760a37b0be95dfc3beb944151168e49007253f825f13228",
+  "size": 969512
  }
 }
